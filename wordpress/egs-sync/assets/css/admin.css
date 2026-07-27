@@ -1,0 +1,73 @@
+/* EGS Online Dashboard — WordPress admin styles */
+.egs-wrap { max-width: 1180px; margin: 16px 20px; }
+.egs-title { font-size: 24px; font-weight: 700; color: #1f2937; margin: 0 0 2px; }
+.egs-muted { color: #6b7280; font-size: 13px; }
+.egs-req { color: #e11d48; }
+
+.egs-notice { padding: 10px 16px; border-radius: 10px; margin: 0 0 16px; font-weight: 600; }
+.egs-notice-success { background: #ecfdf5; color: #047857; border: 1px solid #a7f3d0; }
+
+.egs-stat-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 20px 0; }
+.egs-stat { background: #fff; border: 1px solid #eef2f7; border-radius: 16px; padding: 20px; box-shadow: 0 1px 3px rgba(15,23,42,.05); }
+.egs-stat .egs-num { display: block; font-size: 30px; font-weight: 800; color: #1f2937; }
+.egs-stat .egs-label { color: #6b7280; font-size: 13px; font-weight: 500; }
+
+.egs-grid { display: grid; gap: 16px; margin-top: 16px; }
+.egs-grid-2 { grid-template-columns: repeat(2, 1fr); }
+.egs-grid-3 { grid-template-columns: repeat(3, 1fr); }
+.egs-span-2 { grid-column: span 2; }
+
+.egs-card { background: #fff; border: 1px solid #eef2f7; border-radius: 16px; padding: 20px; box-shadow: 0 1px 3px rgba(15,23,42,.05); }
+.egs-card h2 { margin: 0 0 14px; font-size: 16px; font-weight: 700; color: #1f2937; }
+
+.egs-chart { position: relative; min-height: 180px; }
+
+.egs-fin { display: flex; gap: 24px; margin-top: 16px; border-top: 1px solid #f1f5f9; padding-top: 14px; }
+.egs-fin div { display: flex; flex-direction: column; }
+.egs-fin strong { font-size: 18px; }
+.egs-green { color: #059669; }
+.egs-red { color: #e11d48; }
+
+.egs-list { list-style: none; margin: 0; padding: 0; }
+.egs-list li { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid #f1f5f9; }
+.egs-list li:last-child { border-bottom: none; }
+.egs-avatar { width: 36px; height: 36px; border-radius: 50%; background: linear-gradient(135deg,#3b66f5,#1f3497); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 12px; flex-shrink: 0; }
+.egs-list-main { display: flex; flex-direction: column; min-width: 0; }
+.egs-name { font-weight: 600; color: #1f2937; }
+.egs-empty { color: #9ca3af; font-size: 13px; padding: 16px 0; }
+.egs-empty-lg { text-align: center; padding: 40px 20px; font-size: 14px; }
+
+.egs-field { display: block; margin-bottom: 12px; }
+.egs-field span { display: block; font-weight: 600; margin-bottom: 6px; color: #374151; }
+.egs-field input { width: 100%; }
+
+.egs-callout { margin-top: 16px; background: #f8fafc; border: 1px solid #eef2f7; border-radius: 12px; padding: 14px; }
+.egs-callout code { background: #1f2937; color: #e0e7ff; padding: 4px 8px; border-radius: 6px; display: inline-block; margin: 6px 0; font-size: 12px; word-break: break-all; }
+
+.egs-stat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.egs-mini-stat { background: #f8fafc; border-radius: 12px; padding: 14px; text-align: center; }
+.egs-mini-stat .egs-num { display: block; font-size: 22px; font-weight: 800; color: #2648e0; }
+.egs-mini-stat .egs-label { font-size: 12px; color: #6b7280; text-transform: capitalize; }
+
+.egs-table-card { padding: 0; overflow: hidden; }
+.egs-table { border: none !important; }
+.egs-table th { font-size: 11px; text-transform: uppercase; letter-spacing: .04em; color: #94a3b8; }
+.egs-table td { color: #374151; }
+.egs-table-card .egs-table thead th { background: #f8fafc; }
+
+.egs-badge { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; text-transform: capitalize; }
+.egs-badge-green { background: #d1fae5; color: #047857; }
+.egs-badge-red { background: #ffe4e6; color: #be123c; }
+.egs-badge-amber { background: #fef3c7; color: #b45309; }
+.egs-badge-blue { background: #dbeafe; color: #1d4ed8; }
+.egs-badge-brand { background: #eef4ff; color: #2648e0; }
+
+@media (max-width: 1100px) {
+  .egs-grid-3 { grid-template-columns: 1fr; }
+  .egs-span-2 { grid-column: span 1; }
+  .egs-grid-2 { grid-template-columns: 1fr; }
+}
+@media (max-width: 782px) {
+  .egs-stat-row { grid-template-columns: repeat(2, 1fr); }
+  .egs-stat-grid { grid-template-columns: repeat(2, 1fr); }
+}
