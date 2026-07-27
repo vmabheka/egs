@@ -1,9 +1,5 @@
 name: Build Windows Desktop App
 
-# Produces the Evergreen School System Windows installer (.exe) in the cloud,
-# so you never need a Windows machine locally. Trigger it from the Actions tab
-# (or it runs automatically on version tags).
-
 on:
   workflow_dispatch:
   push:
@@ -15,12 +11,12 @@ jobs:
     runs-on: windows-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
-          node-version: 20
+          node-version: 22
           cache: npm
 
       - name: Install core workspaces (client + server)
@@ -40,7 +36,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Upload installer artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: Evergreen-School-System-Windows
           path: dist-electron/*.exe
