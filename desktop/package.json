@@ -6,32 +6,28 @@
   "author": "Evergreen School System",
   "license": "MIT",
   "main": "main.cjs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vmabheka/egs.git",
+    "directory": "desktop"
+  },
   "scripts": {
     "dev": "cross-env VITE_DEV_SERVER_URL=http://localhost:5173 electron .",
     "build:web": "npm --prefix ../client run build",
     "dist": "npm run build:web && electron-builder --win nsis --publish never",
-    "dist:portable": "npm run build:web && electron-builder --win portable",
+    "dist:portable": "npm run build:web && electron-builder --win portable --publish never",
     "start": "electron ."
   },
   "build": {
     "appId": "com.evergreen.egs",
     "productName": "Evergreen School System",
-    "directories": {
-      "output": "../dist-electron",
-      "buildResources": "build"
-    },
-    "files": [
-      "main.cjs",
-      "preload.cjs",
-      "../client/dist/**/*"
-    ],
+    "directories": { "output": "../dist-electron", "buildResources": "build" },
+    "files": [ "main.cjs", "preload.cjs", "../client/dist/**/*" ],
+    "detectUpdateChannel": false,
+    "generateUpdatesFilesForAllChannels": false,
+    "publish": { "provider": "github", "owner": "vmabheka", "repo": "egs" },
     "win": {
-      "target": [
-        {
-          "target": "nsis",
-          "arch": ["x64"]
-        }
-      ],
+      "target": [ { "target": "nsis", "arch": ["x64"] } ],
       "artifactName": "Evergreen-School-System-Setup-${version}.${ext}"
     },
     "nsis": {
@@ -42,9 +38,7 @@
       "createStartMenuShortcut": true,
       "shortcutName": "Evergreen School System"
     },
-    "portable": {
-      "artifactName": "Evergreen-School-System-Portable-${version}.${ext}"
-    }
+    "portable": { "artifactName": "Evergreen-School-System-Portable-${version}.${ext}" }
   },
   "devDependencies": {
     "cross-env": "^7.0.3",
